@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c4906c4a-794e-4498-b027-727b943d4f25" name="Changes" comment="add work">
+      <change afterPath="$USER_HOME$/OneDrive/Material de trabalho/exercicios de python - Copy/20-reais.jpg" afterDir="false" />
+      <change afterPath="$USER_HOME$/OneDrive/Material de trabalho/exercicios de python - Copy/exe1/diviaso.py" afterDir="false" />
+      <change afterPath="$USER_HOME$/OneDrive/Material de trabalho/exercicios de python - Copy/exe1/exe1.py" afterDir="false" />
+      <change afterPath="$USER_HOME$/OneDrive/Material de trabalho/exercicios de python - Copy/exe1/firsttime" afterDir="false" />
+      <change afterPath="$USER_HOME$/OneDrive/Material de trabalho/exercicios de python - Copy/exe1/teste 2,py.py" afterDir="false" />
+      <change afterPath="$USER_HOME$/OneDrive/Material de trabalho/exercicios de python - Copy/exe1/teste 2.py" afterDir="false" />
+      <change afterPath="$USER_HOME$/OneDrive/Material de trabalho/exercicios de python - Copy/exe1/teste 3.py" afterDir="false" />
+      <change afterPath="$USER_HOME$/OneDrive/Material de trabalho/exercicios de python - Copy/exe1/teste soma.py" afterDir="false" />
+      <change afterPath="$USER_HOME$/OneDrive/Material de trabalho/exercicios de python - Copy/exercicios de python.rtf" afterDir="false" />
+      <change afterPath="$USER_HOME$/OneDrive/Material de trabalho/exercicios de python - Copy/projetosaula" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$USER_HOME$/OneDrive/Material de trabalho/exercicios de python - Copy" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="31c1fhU3eJjq7KEw9t00HWQwkXT" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.__init__.executor": "Run",
+    "Python.exe001.executor": "Run",
+    "Python.exe005.executor": "Run",
+    "Python.exe006.executor": "Run",
+    "Python.exe007.executor": "Run",
+    "Python.exe008.executor": "Run",
+    "Python.exe009.executor": "Run",
+    "Python.exe010.executor": "Run",
+    "Python.exe011.executor": "Run",
+    "Python.exe012.executor": "Run",
+    "Python.exe013.executor": "Run",
+    "Python.exe014.executor": "Run",
+    "Python.exe015.executor": "Run",
+    "Python.exe016.executor": "Run",
+    "Python.exe017.executor": "Run",
+    "Python.exe030.executor": "Run",
+    "Python.exe034.executor": "Run",
+    "Python.exe055.executor": "Run",
+    "Python.exe069.executor": "Run",
+    "Python.exe071.executor": "Run",
+    "Python.exe082.executor": "Run",
+    "Python.exe089.executor": "Run",
+    "Python.exe090.executor": "Run",
+    "Python.exe114.executor": "Run",
+    "Python.exe89IA.executor": "Run",
+    "Python.sistema115.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/ANDRE TI/PycharmProjects/PythonProject",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\ANDRE TI\PycharmProjects\PythonProject" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python.exe017">
+    <configuration name="exe017" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="exe100" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../EXE100/exe1" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/../EXE100/exe1/exe017.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="exe071" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="exe100" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../EXE100/exe1" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/../EXE100/exe1/exe071.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="exe089" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="exe100" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../EXE100/exe1" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/../EXE100/exe1/exe089.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="exe090" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="exe100" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../EXE100/exe1" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/../EXE100/exe1/exe090.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="exe89IA" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="exe100" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../EXE100/exe1" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/../EXE100/exe1/exe89IA.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.exe017" />
+        <item itemvalue="Python.exe090" />
+        <item itemvalue="Python.exe89IA" />
+        <item itemvalue="Python.exe089" />
+        <item itemvalue="Python.exe071" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-e03c56caf84a-JavaScript-PY-252.23892.515" />
+        <option value="bundled-python-sdk-7e47963ff851-f0eec537fc84-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.23892.515" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c4906c4a-794e-4498-b027-727b943d4f25" name="Changes" comment="" />
+      <created>1755808674550</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1755808674550</updated>
+      <workItem from="1755808875793" duration="2146000" />
+      <workItem from="1755860576037" duration="1150000" />
+      <workItem from="1755882877974" duration="212000" />
+      <workItem from="1755883795364" duration="611000" />
+      <workItem from="1756118874722" duration="2543000" />
+      <workItem from="1756141868883" duration="611000" />
+      <workItem from="1756148009039" duration="94000" />
+      <workItem from="1756205533843" duration="631000" />
+      <workItem from="1756289272139" duration="1925000" />
+      <workItem from="1756314599842" duration="1283000" />
+      <workItem from="1756378401446" duration="3413000" />
+      <workItem from="1756463421133" duration="2488000" />
+      <workItem from="1756725338502" duration="2338000" />
+      <workItem from="1756734441540" duration="3000" />
+      <workItem from="1756822910097" duration="445000" />
+      <workItem from="1756833840261" duration="260000" />
+      <workItem from="1756835691496" duration="2109000" />
+      <workItem from="1756896690106" duration="6283000" />
+      <workItem from="1756994337860" duration="6544000" />
+      <workItem from="1757030229062" duration="634000" />
+      <workItem from="1757068303719" duration="2836000" />
+      <workItem from="1757185059561" duration="12000" />
+      <workItem from="1757186917415" duration="526000" />
+      <workItem from="1757339335098" duration="4680000" />
+      <workItem from="1758050027929" duration="147000" />
+    </task>
+    <task id="LOCAL-00001" summary="add work">
+      <option name="closed" value="true" />
+      <created>1758050194788</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1758050194792</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="add work" />
+    <option name="LAST_COMMIT_MESSAGE" value="add work" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/PythonProject$exe010.coverage" NAME="exe010 Coverage Results" MODIFIED="1756315803153" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../EXE100/exe1" />
+    <SUITE FILE_PATH="coverage/PythonProject$exe013.coverage" NAME="exe013 Coverage Results" MODIFIED="1756464527128" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../EXE100/exe1" />
+    <SUITE FILE_PATH="coverage/PythonProject$exe030.coverage" NAME="exe030 Coverage Results" MODIFIED="1755861328495" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../EXE100/exe1" />
+    <SUITE FILE_PATH="coverage/PythonProject$exe071.coverage" NAME="exe071 Coverage Results" MODIFIED="1756836225636" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../EXE100/exe1" />
+    <SUITE FILE_PATH="coverage/PythonProject$exe001.coverage" NAME="exe001 Coverage Results" MODIFIED="1755861312700" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../EXE100/exe1" />
+    <SUITE FILE_PATH="coverage/PythonProject$exe008.coverage" NAME="exe008 Coverage Results" MODIFIED="1756315120800" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../EXE100/exe1" />
+    <SUITE FILE_PATH="coverage/PythonProject$exe015.coverage" NAME="exe015 Coverage Results" MODIFIED="1756725909655" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../EXE100/exe1" />
+    <SUITE FILE_PATH="coverage/PythonProject$exe006.coverage" NAME="exe006 Coverage Results" MODIFIED="1756121834561" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../EXE100/exe1" />
+    <SUITE FILE_PATH="coverage/PythonProject$__init__.coverage" NAME="__init__ Coverage Results" MODIFIED="1755809620627" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/exe1/exe115/biblio/interface" />
+    <SUITE FILE_PATH="coverage/PythonProject$exe012.coverage" NAME="exe012 Coverage Results" MODIFIED="1756381001929" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../EXE100/exe1" />
+    <SUITE FILE_PATH="coverage/PythonProject$exe89IA.coverage" NAME="exe89IA Coverage Results" MODIFIED="1756995318897" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../EXE100/exe1" />
+    <SUITE FILE_PATH="coverage/PythonProject$exe055.coverage" NAME="exe055 Coverage Results" MODIFIED="1756835882152" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../EXE100/exe1" />
+    <SUITE FILE_PATH="coverage/PythonProject$exe090.coverage" NAME="exe090 Coverage Results" MODIFIED="1756997217117" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../EXE100/exe1" />
+    <SUITE FILE_PATH="coverage/PythonProject$exe017.coverage" NAME="exe017 Coverage Results" MODIFIED="1757069430678" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../EXE100/exe1" />
+    <SUITE FILE_PATH="coverage/PythonProject$exe014.coverage" NAME="exe014 Coverage Results" MODIFIED="1756465309609" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../EXE100/exe1" />
+    <SUITE FILE_PATH="coverage/PythonProject$exe009.coverage" NAME="exe009 Coverage Results" MODIFIED="1756315194746" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../EXE100/exe1" />
+    <SUITE FILE_PATH="coverage/PythonProject$exe011.coverage" NAME="exe011 Coverage Results" MODIFIED="1756380549574" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../EXE100/exe1" />
+    <SUITE FILE_PATH="coverage/PythonProject$exe005.coverage" NAME="exe005 Coverage Results" MODIFIED="1756120270434" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../EXE100/exe1" />
+    <SUITE FILE_PATH="coverage/PythonProject$exe034.coverage" NAME="exe034 Coverage Results" MODIFIED="1755861373748" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../EXE100/exe1" />
+    <SUITE FILE_PATH="coverage/PythonProject$exe069.coverage" NAME="exe069 Coverage Results" MODIFIED="1756836121881" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../EXE100/exe1" />
+    <SUITE FILE_PATH="coverage/PythonProject$sistema115.coverage" NAME="sistema115 Coverage Results" MODIFIED="1755809577205" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/exe1/exe115" />
+    <SUITE FILE_PATH="coverage/PythonProject$exe007.coverage" NAME="exe007 Coverage Results" MODIFIED="1756289826859" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../EXE100/exe1" />
+    <SUITE FILE_PATH="coverage/PythonProject$exe089.coverage" NAME="exe089 Coverage Results" MODIFIED="1756995182010" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../EXE100/exe1" />
+    <SUITE FILE_PATH="coverage/PythonProject$exe114.coverage" NAME="exe114 Coverage Results" MODIFIED="1755809182447" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/exe1" />
+    <SUITE FILE_PATH="coverage/PythonProject$exe016.coverage" NAME="exe016 Coverage Results" MODIFIED="1756835699895" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../EXE100/exe1" />
+  </component>
+</project>
